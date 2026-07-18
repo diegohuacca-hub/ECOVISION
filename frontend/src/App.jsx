@@ -9,7 +9,6 @@ import Chat from './pages/Chat'
 import Ranking from './pages/Ranking'
 import Tutorial from './pages/Tutorial'
 import FaceRegister from './pages/FaceRegister'
-import Kiosk from './pages/Kiosk'
 import Institution from './pages/Institution'
 import AdminPanel from './pages/AdminPanel'
 
@@ -48,7 +47,6 @@ function Nav() {
       <Link to="/reciclar" className="hover:underline">Reciclar</Link>
       <Link to="/chat" className="hover:underline">Agente IA</Link>
       <Link to="/ranking" className="hover:underline">Ranking</Link>
-      <Link to="/kiosco" className="hover:underline">Kiosco</Link>
       {(role === 'ADMIN' || role === 'DOCENTE') && <Link to="/institucion" className="hover:underline">Institución</Link>}
       {role === 'ADMIN' && <Link to="/admin" className="hover:underline">Admin</Link>}
       <Link to="/tutorial" className="hover:underline text-sm opacity-80">Ver tutorial</Link>
@@ -68,7 +66,6 @@ export default function App() {
         <Route path="/register" element={<Register />} />
         <Route path="/tutorial" element={<Protected><Tutorial /></Protected>} />
         <Route path="/facial" element={<Protected><FaceRegister /></Protected>} />
-        <Route path="/kiosco" element={<Kiosk />} />
         <Route path="/institucion" element={<Protected><Institution /></Protected>} />
         <Route path="/admin" element={<Protected><AdminPanel /></Protected>} />
         <Route path="/" element={<Protected><TutorialGate><Dashboard /></TutorialGate></Protected>} />

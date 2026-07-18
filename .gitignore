@@ -1,0 +1,30 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node modules
+node_modules/
+dist/
+.vite-cache/
+.vite/
+
+# Databases & local configs
+*.sqlite3
+.env
+.env.local
+
+# ML models (large binaries)
+*.pt
+*.onnx
+imagenet_class_index.json
+ai-service/models/
+ai-service/yolo11n.pt
+
+# OS specific files
+.DS_Store
+Thumbs.db
