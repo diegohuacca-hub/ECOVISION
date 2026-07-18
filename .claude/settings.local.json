@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where python *)",
+      "Bash(py -0)",
+      "Bash(python -m py_compile backend/apps/recycling/services.py)",
+      "Bash(command -v node)",
+      "Bash(command -v npx)",
+      "Bash(python -c \"import rest_framework_simplejwt; print\\('ok'\\)\")",
+      "Bash(python -m venv venv)",
+      "Bash(\"/c/Users/LENOVO/AppData/Local/Programs/Python/Python311/python.exe\" --version)"
+    ]
+  }
+}
